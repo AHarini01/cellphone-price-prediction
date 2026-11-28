@@ -204,7 +204,7 @@ Cellphone-Price-Prediction/
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Harini Alaguraj**
 
 Aspiring Data Analyst | Python | SQL | Machine Learning | Data Visualization
 
